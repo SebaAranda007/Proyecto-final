@@ -183,77 +183,99 @@ form {
 
 /* ===== BANNER RESPONSIVE ===== */
 .banner {
-  position: relative;
+    position: relative;
 }
 
 /* Imagen adaptable */
 .banner__img {
-  height: 65vh;
-  min-height: 320px;
-  object-fit: cover;
+    height: 65vh;
+    min-height: 320px;
+    object-fit: cover;
 }
 
 /* Overlay */
 .carousel-item::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(0,0,0,.55),
-    rgba(0,0,0,.35),
-    rgba(0,0,0,.65)
-  );
-  z-index: 1;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, .55),
+            rgba(0, 0, 0, .35),
+            rgba(0, 0, 0, .65));
+    z-index: 1;
 }
 
 /* Texto */
 .banner__caption {
-  z-index: 2;
-  bottom: 18%;
+    z-index: 2;
+    bottom: 18%;
 }
 
 .banner__title {
-  font-weight: 800;
-  text-shadow: 0 4px 12px rgba(0,0,0,.6);
+    font-weight: 800;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, .6);
 }
 
 .banner__text {
-  max-width: 700px;
-  margin: 0 auto;
+    max-width: 700px;
+    margin: 0 auto;
 }
 
 /* ✅ MOBILE */
 @media (max-width: 768px) {
-  .banner__img {
-    height: 45vh;
-  }
+    .banner__img {
+        height: 45vh;
+    }
 
-  .banner__caption {
-    bottom: 12%;
-    padding: 0 1rem;
-  }
+    .banner__caption {
+        bottom: 12%;
+        padding: 0 1rem;
+    }
 
-  .banner__title {
-    font-size: 1.5rem;
-  }
+    .banner__title {
+        font-size: 1.5rem;
+    }
 
-  .banner__text {
-    font-size: 0.95rem;
-  }
+    .banner__text {
+        font-size: 0.95rem;
+    }
 }
 
 /* ✅ EXTRA SMALL */
 @media (max-width: 480px) {
-  .banner__img {
-    height: 38vh;
-  }
+    .banner__img {
+        height: 38vh;
+    }
 
-  .banner__title {
-    font-size: 1.2rem;
-  }
+    .banner__title {
+        font-size: 1.2rem;
+    }
 
-  .banner__text {
-    display: none; /* limpia el mobile */
-  }
+    .banner__text {
+        display: none;
+        /* limpia el mobile */
+    }
 }
+
+
+
+.nosotros p {
+    line-height: 1.6
+}
+
+.nosotros__img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover
+}
+
+@media (max-width:768px) {
+    .nosotros {
+        text-align: center
+    }
+
+    .nosotros__img {
+        height: 260px
+    }
+}
+
