@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #f8f9fa;
+    color: #111;
+}
+
+.navbar {
+    background-color: #c21111;
+}
+
+.navbar .nav-link {
+    color: #fff;
+
+    font-weight: 500;
+    transition: color .3s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+    color: #0d6efd;
+}
+
+.moto-card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all .3s ease-in-out;
+}
+
+.moto-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .15);
+}
+
+.moto-card img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0b5ed7;
+}
+
+header {
+    box-shadow: 0 3px 5px rgba(0, 0, 0, .1);
+}
+
+footer {
+    background-color: #111;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+.grid-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+
+}
+
+.hero {
+    height: 80vh;
+    background: url("img/portada.jpg") center/cover no-repeat;
+    color: #fff;
+
+}
+
+.hero h1 {
+    opacity: 0;
+    animation: aparecer 1s ease-out forwards;
+}
+
+
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(1.25rem)
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+
+form {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .1);
+}
+
+
+
+.banner .carousel-item {
+    position: relative
+}
+
+.banner .banner__img {
+    height: 55vh;
+    object-fit: cover;
+    filter: saturate(1.05) contrast(1.05)
+}
+
+.banner .carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, .55), rgba(0, 0, 0, .35), rgba(0, 0, 0, .65));
+    z-index: 1
+}
+
+.banner .banner__caption {
+    z-index: 2;
+    text-align: center;
+    bottom: 18%
+}
+
+.banner .banner__title {
+    font-weight: 800;
+    letter-spacing: .5px;
+    text-shadow: 0 6px 18px rgba(0, 0, 0, .55);
+    animation: bannerIn .9s ease-out both
+}
+
+.banner .banner__text {
+    max-width: 780px;
+    margin: 0 auto 1rem;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, .45);
+    opacity: .95;
+    animation: bannerIn .9s ease-out .08s both
+}
+
+.banner .btn {
+    animation: bannerIn .9s ease-out .16s both
+}
+
+@keyframes bannerIn {
+    from {
+        opacity: 0;
+        transform: translateY(18px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+@media (max-width:768px) {
+    .banner .banner__img {
+        height: 42vh
+    }
+
+    .banner .banner__caption {
+        bottom: 14%
+    }
+
+    .banner .banner__title {
+        font-size: 1.6rem
+    }
+}

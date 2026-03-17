@@ -1,0 +1,64 @@
+.banner {
+  .carousel-item {
+    position: relative;
+  }
+
+  .banner__img {
+    height: 55vh;
+    object-fit: cover;
+    filter: saturate(1.05) contrast(1.05);
+  }
+
+  // Overlay para mejorar legibilidad del texto
+  .carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.35),
+      rgba(0, 0, 0, 0.65)
+    );
+    z-index: 1;
+  }
+
+  .banner__caption {
+    z-index: 2;
+    text-align: center;
+    bottom: 18%;
+  }
+
+  .banner__title {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-shadow: 0 6px 18px rgba(0,0,0,.55);
+    animation: bannerIn .9s ease-out both;
+  }
+
+  .banner__text {
+    max-width: 780px;
+    margin: 0 auto 1rem;
+    text-shadow: 0 4px 12px rgba(0,0,0,.45);
+    opacity: .95;
+    animation: bannerIn .9s ease-out .08s both;
+  }
+
+  .btn {
+    animation: bannerIn .9s ease-out .16s both;
+  }
+}
+
+@keyframes bannerIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .banner {
+    .banner__img { height: 42vh; }
+    .banner__caption { bottom: 14%; }
+    .banner__title { font-size: 1.6rem; }
+  }
+}

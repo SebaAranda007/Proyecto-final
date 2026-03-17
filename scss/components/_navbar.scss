@@ -1,0 +1,14 @@
+.navbar {
+    background-color: $color-oscuro;
+
+    .nav-link {
+        color: white;
+        font-weight: 500;
+
+        @include transition(color);
+
+        &:hover {
+            color: $color-primario;
+        }
+    }
+}
